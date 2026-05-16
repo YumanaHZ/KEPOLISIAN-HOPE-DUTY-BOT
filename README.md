@@ -4,7 +4,7 @@
   <h1>Kepolisian Hope Duty Bot</h1>
 
   <p>
-    <b>Discord duty management bot untuk Kepolisian GTA Roleplay.</b><br />
+    <b>Bot Discord duty management untuk Kepolisian GTA Roleplay.</b><br />
     Button-based, weekly report, Google Sheets integration, SQLite storage, dan siap di-hosting di Pterodactyl.
   </p>
 
