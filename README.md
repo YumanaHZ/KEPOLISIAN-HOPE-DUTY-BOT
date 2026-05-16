@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.svg" width="150" alt="Kepolisian Hope Duty Bot Logo" />
+  <img src="assets/logo.png" width="150" alt="Kepolisian Hope Duty Bot Logo" />
 
   <h1>Kepolisian Hope Duty Bot</h1>
 
