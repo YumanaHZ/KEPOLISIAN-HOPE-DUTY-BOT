@@ -1,0 +1,44 @@
+{
+  "name": "kepolisian-hope-duty-bot",
+  "version": "1.1.0",
+  "description": "Discord Duty Bot untuk kepolisian GTA RP dengan button panel, SQLite, dan Google Sheets mingguan otomatis.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "init-db": "node src/scripts/initDatabase.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discord-js",
+    "duty-bot",
+    "google-sheets",
+    "sqlite",
+    "gta-rp",
+    "kepolisian",
+    "roleplay",
+    "button-panel"
+  ],
+  "author": "YumanaHZ",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "latest",
+    "discord.js": "^14.26.4",
+    "dotenv": "latest",
+    "googleapis": "latest",
+    "luxon": "latest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YumanaHZ/kepolisian-hope-duty-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YumanaHZ/kepolisian-hope-duty-bot/issues"
+  },
+  "homepage": "https://github.com/YumanaHZ/kepolisian-hope-duty-bot#readme"
+}
